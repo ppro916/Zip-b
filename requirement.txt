@@ -1,0 +1,14 @@
+### PKG PACKAGES ###
+python
+clang
+git
+openssl
+libffi
+rust
+binutils
+
+### PIP PACKAGES ###
+pip==21.2.4
+wheel==0.37.0
+cython==0.29.24
+numpy==1.21.2
